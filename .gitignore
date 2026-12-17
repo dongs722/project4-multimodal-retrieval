@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+_upload_tmp.jpg
+openclip.npz
+results/
